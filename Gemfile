@@ -49,7 +49,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 # Dry gems for operations pattern
-gem "dry-validation", "~> 1.10"
+gem "dry-validation", "~> 1.12"
 gem "dry-monads", "~> 1.11"
 
 # Simple, Heroku-friendly Rails app configuration using ENV and a single YAML file
